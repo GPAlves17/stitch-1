@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed": "#2b1613",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#5b403c",
+              "on-tertiary-fixed-variant": "#4c463c",
+              "surface-container-low": "#f4f3f2",
+              "outline-variant": "#d3c3c0",
+              "primary": "#271310",
+              "on-primary-container": "#ae8d87",
+              "on-secondary-fixed": "#1c1d06",
+              "secondary": "#606043",
+              "on-tertiary-fixed": "#1f1b13",
+              "surface-container-high": "#e9e8e7",
+              "secondary-fixed-dim": "#cac8a5",
+              "on-surface": "#1a1c1c",
+              "tertiary-fixed": "#ebe1d4",
+              "inverse-primary": "#e3beb8",
+              "surface-tint": "#745853",
+              "on-error-container": "#93000a",
+              "secondary-container": "#e6e4bf",
+              "on-secondary-fixed-variant": "#48482d",
+              "error": "#ba1a1a",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#cfc5b9",
+              "surface-dim": "#dadad9",
+              "surface-container-highest": "#e3e2e1",
+              "surface": "#faf9f8",
+              "tertiary": "#1c1810",
+              "surface-container": "#eeeeed",
+              "on-tertiary-container": "#9b9387",
+              "primary-fixed": "#ffdad4",
+              "tertiary-container": "#312c23",
+              "surface-variant": "#e3e2e1",
+              "inverse-surface": "#2f3130",
+              "on-background": "#1a1c1c",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#faf9f8",
+              "primary-fixed-dim": "#e3beb8",
+              "secondary-fixed": "#e6e4bf",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#f1f0f0",
+              "on-secondary-container": "#666648",
+              "outline": "#827472",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-surface-variant": "#504442",
+              "primary-container": "#3e2723",
+              "background": "#faf9f8"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-notoSerif { font-family: 'Noto Serif', serif; }
+      .font-manrope { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-manrope selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/80 dark:bg-[#271310]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-surface" data-icon="coffee">coffee</span>
+<span class="text-2xl font-bold font-notoSerif text-[#271310] dark:text-[#faf9f8] tracking-tight">The Urban Alchemist</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#271310] dark:text-[#faf9f8] font-bold border-b-2 border-[#606043] transition-colors duration-300" href="#hero">Our Story</a>
+<a class="text-[#271310]/70 dark:text-[#faf9f8]/70 font-manrope uppercase tracking-widest text-xs hover:text-[#606043] transition-colors duration-300" href="#menu">Menu</a>
+<a class="text-[#271310]/70 dark:text-[#faf9f8]/70 font-manrope uppercase tracking-widest text-xs hover:text-[#606043] transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="text-[#271310]/70 dark:text-[#faf9f8]/70 font-manrope uppercase tracking-widest text-xs hover:text-[#606043] transition-colors duration-300" href="#location">Location</a>
+<button class="bg-primary text-on-primary px-6 py-2 font-manrope uppercase tracking-widest text-[10px] font-bold active:scale-95 duration-200">Order Now</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface" id="hero">
+<div class="max-w-screen-2xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 z-10">
+<p class="font-label uppercase tracking-[0.3em] text-[10px] text-secondary mb-6">Smithfield, Dublin 7</p>
+<h1 class="font-headline text-6xl md:text-8xl text-primary leading-[1.1] tracking-tighter mb-8">Modern <br/><span class="italic">Rituals</span></h1>
+<p class="text-on-surface-variant text-lg max-w-md mb-10 leading-relaxed">A sanctuary for the intentional commuter. Crafting precision espresso and artisanal bakes in the heart of Dublin's most vibrant district.</p>
+<div class="flex items-center gap-8">
+<a class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-5 font-bold uppercase tracking-widest text-xs shadow-xl shadow-primary/10" href="#menu">View Menu</a>
+<a class="group flex items-center gap-2 text-primary font-bold uppercase tracking-widest text-xs border-b-2 border-secondary" href="#location">
+                            Find Us 
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-7 relative h-[618px] lg:h-[751px]">
+<div class="absolute inset-0 bg-surface-container-low rounded-lg overflow-hidden shadow-2xl">
+<img alt="Minimalist Cafe Interior" class="w-full h-full object-cover" data-alt="Close up of a minimalist latte and flaky croissant on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACmU1X3uXuxUSH_pJp-N66L2SZevuI_NFULRuEgxnSaUMWe4jh9qSCSpXmvLBtrhs_FsClBMc_mf5-SWbX0UE5QJRXXRzUfDrX0p4r_rFnPFkNtqbDuKTALPQqtUAAMWGtqKwsehLqo5edBrw-w_WHAnL20yzLuDT5YSJysZ_Is4pKjnEfFnk1BuCYJcTNqZQXB_sV8vETAIbo06BsxYhHI1NcScGBwWCOwDl4SX4dQxxUEcx9AR7TFSeleu4fufSdUq8wdiNK0w"/>
+</div>
+<!-- Signature Oat Overlay Component -->
+<div class="absolute -bottom-12 -left-12 hidden lg:block bg-secondary-container p-8 max-w-xs shadow-2xl">
+<span class="material-symbols-outlined text-on-secondary-container mb-4" style="font-variation-settings: 'FILL' 1;">star</span>
+<h3 class="font-headline text-2xl text-on-secondary-container leading-tight">Freshly baked in-house, every sunrise.</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- About: Our Story -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-4">
+<h2 class="font-headline text-4xl text-primary sticky top-32">Our Story</h2>
+</div>
+<div class="lg:col-span-8 space-y-12">
+<div class="space-y-6">
+<p class="font-headline text-3xl text-on-surface-variant leading-snug">The Urban Alchemist was born from a simple belief: that coffee is more than caffeine—it's alchemy.</p>
+<p class="text-lg leading-relaxed text-on-surface-variant/80">Located in the historic cobblestoned neighborhood of Smithfield, we bridge the gap between Dublin’s industrial past and its creative future. We source our beans ethically, following the journey from small-lot farmers to our custom-built roastery.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-12">
+<div class="bg-surface-container-lowest p-10">
+<span class="material-symbols-outlined text-secondary mb-4">eco</span>
+<h4 class="font-headline text-xl mb-4">Ethical Sourcing</h4>
+<p class="text-sm text-on-surface-variant">Direct trade relationships ensuring farmers are paid well above fair trade standards for exceptional quality.</p>
+</div>
+<div class="bg-surface-container-lowest p-10">
+<span class="material-symbols-outlined text-secondary mb-4">local_shipping</span>
+<h4 class="font-headline text-xl mb-4">Local Bakes</h4>
+<p class="text-sm text-on-surface-variant">Partnering with Smithfield growers and local dairies to bring the freshest Irish ingredients to our pastry kitchen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-32 bg-surface" id="menu">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="text-center mb-24">
+<p class="font-label uppercase tracking-[0.3em] text-[10px] text-secondary mb-4">Curated Selection</p>
+<h2 class="font-headline text-5xl text-primary">The Alchemist’s Brews</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<!-- Specialty Coffee -->
+<div class="space-y-12">
+<h3 class="font-headline text-2xl border-b border-outline-variant/30 pb-4">Specialty Coffee</h3>
+<div class="space-y-8">
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Single Origin Pour Over</h4>
+<p class="text-sm text-on-surface-variant/70 italic">Rotating seasonal micro-lots, hand-poured</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€4.80</span>
+</div>
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Alchemy Flat White</h4>
+<p class="text-sm text-on-surface-variant/70 italic">Double shot espresso, velvety oat milk</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€3.90</span>
+</div>
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Cold Brew Reserve</h4>
+<p class="text-sm text-on-surface-variant/70 italic">18-hour steep, chocolate &amp; stone fruit notes</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€4.50</span>
+</div>
+</div>
+</div>
+<!-- Pastries -->
+<div class="space-y-12">
+<h3 class="font-headline text-2xl border-b border-outline-variant/30 pb-4">Pastries &amp; Bakes</h3>
+<div class="space-y-8">
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Smithfield Sourdough</h4>
+<p class="text-sm text-on-surface-variant/70 italic">Served with cultured sea salt butter</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€5.20</span>
+</div>
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Salted Caramel Tart</h4>
+<p class="text-sm text-on-surface-variant/70 italic">Dark chocolate ganache, Maldon salt</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€4.50</span>
+</div>
+<div class="flex justify-between items-start group">
+<div>
+<h4 class="font-bold text-primary uppercase tracking-widest text-xs mb-1">Pistachio Croissant</h4>
+<p class="text-sm text-on-surface-variant/70 italic">Twice-baked, house pistachio cream</p>
+</div>
+<span class="font-notoSerif text-lg text-primary">€4.20</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery: Bento Grid -->
+<section class="py-32 bg-surface-container-low" id="gallery">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-[1000px] md:h-[700px]">
+<div class="md:col-span-2 md:row-span-2 rounded-lg overflow-hidden group">
+<img alt="Specialty Coffee" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Close up of a barista preparing a pour over coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_gNH45HsPWiMtikQyhqZTt8xJnZ1mLZwkhCHedVppFDgMtIYrmirtM8PU3v5FrqtU_iPpUGdp0OwuomUHunChE25p2In3D88n74j8aI1JidJlZ1rkAyZ_sDwkaiu6T6OAVU0W746wskZE-JNIY57rw6WRYUh2DpFDZ7fEEDt_AGLZ0e6H0Et5mS8U9-hqzDpl3nwtPQbraftnscRByAFszegpFefTaZGl0eBKGuN6ERatEa4jUYuLFBgzAJ1dbf81XMh99b-0FQ"/>
+</div>
+<div class="md:col-span-2 md:row-span-1 rounded-lg overflow-hidden group">
+<img alt="Cafe Interior" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Industrial chic cafe interior with concrete walls and wooden furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEpDh3y6zDHmYG9u2IKxPrz3xpYaeREqo128RtqMzD6-3FdIzfx21-LQvJRXPngAW4IEZeY9ikq1-njX9JwUdgwqFAu5Rz0gZQjArw87JQHQnGQmSpfRuPXE4ivP6gk6oG5o9dCbsTeD6VEJYHsjq4dqKivJP1yQwf7iOaV0gKAdVnMECQQH4zqywf_gRLaFwQVHNIFqWyM0YLkgITicttjod4_fGWXm1U4trrcdMGNlJ-sQiDi-t-IUn3K6CWxv2ZwcC4zeLTCw"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 rounded-lg overflow-hidden group">
+<img alt="Pastries" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Close up of freshly baked flaky pastries on a tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAMiKuchSomLB9A5x92zswQr7K2yB0Qzak1OaM9IKsCoinsD1Qo-PLi86urBkcH3DXXm2R9IWqCpHCW-0MxUTKOp883e0MPoBtiqSvJ5lol9ZbrWE-kgJXtVtr1bMJ3M7e2v0OXd9oCwbG2qV6-zsuGYqwBvQFcEau82VeU0Uq85ekVcPFjM0IVcrBph2nkiVVySA2Xg_fJ5UfT9FAR_a5DdU59G76xx8t_ucQLXz6YMZaF829GDrRGIKjmFrEPePo6r95EC6s_w"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 rounded-lg overflow-hidden group">
+<img alt="Coffee Cup" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="A minimalist white coffee cup on a black saucer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_SV0eB8bKRh7G2k9nXeaNpXVEahuHiT04g4LdI7dyReqVGEznAxkI35oR8hcMXJx-9WpNqZYGhrvhGTP9THrdN_Vg9FMhOtN-61FOjczZT2APSlya7MLCpsuABgaS2Agk8oCofFpS45lVmNkCLIkR6YZgeoDlf-w0bS7Kp7nI5MP0482-fMNCSFF-bC2rFTCNXCOgt-2CMavu8voK-ut2gAM0N-b8mf632QbPMeKK6Y8-Oj-6pEmL7pNJWHDT2Zqv5CFYsbZmpA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Hours -->
+<section class="py-32 bg-surface" id="location">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<h2 class="font-headline text-5xl text-primary mb-12">Visit Us</h2>
+<div class="space-y-12">
+<div>
+<h4 class="font-label uppercase tracking-widest text-[10px] text-secondary mb-4">The Workshop</h4>
+<p class="text-xl font-headline">12 Haymarket, Smithfield<br/>Dublin 7, D07 X3Y2</p>
+</div>
+<div>
+<h4 class="font-label uppercase tracking-widest text-[10px] text-secondary mb-4">Opening Hours</h4>
+<div class="space-y-2 text-on-surface-variant">
+<div class="flex justify-between max-w-xs">
+<span>Monday — Friday</span>
+<span class="font-bold">07:30 — 17:00</span>
+</div>
+<div class="flex justify-between max-w-xs">
+<span>Saturday</span>
+<span class="font-bold">08:30 — 18:00</span>
+</div>
+<div class="flex justify-between max-w-xs">
+<span>Sunday</span>
+<span class="font-bold">09:30 — 16:00</span>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<a class="inline-flex items-center gap-4 text-primary font-bold uppercase tracking-widest text-xs group" href="#">
+<span class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-sm">near_me</span>
+</span>
+                                Get Directions
+                            </a>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2 h-[500px] bg-surface-container-low overflow-hidden rounded-lg">
+<div class="w-full h-full bg-secondary-container/20 flex items-center justify-center relative">
+<img alt="Map View" class="w-full h-full object-cover opacity-50 grayscale" data-location="Smithfield, Dublin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDojPQVk5M5oFmKT2vvb0D38MZakkqkNXV8sZZM0gEheW__3Kf8KDYlH3Cbz4FdFx7_bfLpkAPhyVuOGI7aBsemHaaK2crYiMhlqhSSOT-T-Bll-lstMleOrXnrS4Ok4hJZB5yHcd9Cbez-9MSsptz3y1Dk1fuj1PLmW6Ib9gssBvrUHezjBY10VoyK02djq9ok9gfKhnRpNRCJAaxuxDeDZ9dA4bKHN27pP4-ZlQycqpYUEaw9TQjcIAg3TxAQIkWOHuNvxFlSXw"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-4 h-4 bg-primary rounded-full animate-ping"></div>
+<div class="w-4 h-4 bg-primary rounded-full absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#271310] dark:bg-[#1a0d0b] w-full pt-20 pb-10">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-start px-8 gap-12">
+<div class="space-y-6">
+<span class="font-notoSerif text-xl text-[#faf9f8] block">The Urban Alchemist</span>
+<p class="max-w-sm font-manrope text-sm tracking-wide text-[#faf9f8]/80 leading-relaxed">Refining the daily caffeine ritual through intentional sourcing and architectural precision. Smithfield's home for specialty coffee.</p>
+</div>
+<div class="flex flex-wrap gap-x-16 gap-y-8">
+<div class="space-y-4">
+<h4 class="text-[#faf9f8]/60 font-manrope uppercase tracking-widest text-[10px] font-bold">Discover</h4>
+<ul class="space-y-2">
+<li><a class="text-[#faf9f8]/80 hover:text-[#606043] transition-colors font-manrope text-sm tracking-wide" href="#">Our Story</a></li>
+<li><a class="text-[#faf9f8]/80 hover:text-[#606043] transition-colors font-manrope text-sm tracking-wide" href="#">Menu</a></li>
+<li><a class="text-[#faf9f8]/80 hover:text-[#606043] transition-colors font-manrope text-sm tracking-wide" href="#">Gallery</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#faf9f8]/60 font-manrope uppercase tracking-widest text-[10px] font-bold">Connect</h4>
+<ul class="space-y-2">
+<li><a class="text-[#faf9f8]/80 hover:text-[#606043] transition-colors font-manrope text-sm tracking-wide" href="#">Instagram</a></li>
+<li><a class="text-[#faf9f8]/80 hover:text-[#606043] transition-colors font-manrope text-sm tracking-wide" href="#">Location</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-8 mt-20 pt-8 border-t border-[#faf9f8]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-manrope text-[10px] tracking-[0.2em] uppercase text-[#faf9f8]/40">© 2024 The Urban Alchemist Smithfield. Crafted in Dublin.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-[#faf9f8]/40 text-lg">coffee_maker</span>
+<span class="material-symbols-outlined text-[#faf9f8]/40 text-lg">bakery_dining</span>
+<span class="material-symbols-outlined text-[#faf9f8]/40 text-lg">local_cafe</span>
+</div>
+</div>
+</footer>
+</body></html>
